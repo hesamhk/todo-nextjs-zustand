@@ -1,0 +1,1 @@
+export type Size = "tiny" | "small" | "normall" | "large"

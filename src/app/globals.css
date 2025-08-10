@@ -1,0 +1,48 @@
+@import "../tailwind/components.css";
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-current: currentColor;
+  --color-transparent: transparent;
+  --color-white: #ffffff;
+  --color-primary: #4f46e5;
+  --color-primary-content: #ffffff;
+  --color-primary-focus: #3127e1;
+  --color-emerald: #10b981;
+  --color-emerald-content: #ffffff;
+  --color-emerald-focus: #0d986a;
+  --color-gray: #64748b;
+  --color-gray-content: #ffffff;
+  --color-gray-focus: #556376;
+  --color-slate: #1e293b;
+  --color-slate-content: #ffffff;
+  --color-slate-focus: #121923;
+  --color-base-100: #e5e7eb;
+  --color-base-200: #ffffff;
+  --color-base-300: #f9fafb;
+  --color-base-content: #1e293b;
+  --color-dark-base-100: #1e293b;
+  --color-dark-base-200: #334155;
+  --color-dark-base-300: #475569;
+  --color-dark-base-content: #f9fafb;
+  --color-info: #3abff8;
+  --color-info-content: #18272f;
+  --color-success: #36d399;
+  --color-success-content: #162a21;
+  --color-warning: #fbbd23;
+  --color-warning-content: #312612;
+  --color-error: #f87272;
+  --color-error-content: #311c1b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-yekanbakh);
+  }
+
+  :lang(en) {
+    font-family: var(--font-figtree);
+  }
+}
